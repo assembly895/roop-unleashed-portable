@@ -1,0 +1,7 @@
+{
+  "package": "roop-unleashed-portable",
+  "target": "Roop Unleashed",
+  "version": "v1.2.3",
+  "arch": "x86_64",
+  "salt": "ec2a6f"
+}
